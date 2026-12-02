@@ -29,6 +29,8 @@
 | [lenguaje-de-marcas](https://github.com/eliramser/lenguaje-de-marcas) | Prácticas de HTML y CSS | HTML |
 
 ---
+![Snake animation](https://raw.githubusercontent.com/Namycoco/Namycoco/output/github-contribution-grid-snake.svg)
+
 
 ## 📊 Estadísticas
 
